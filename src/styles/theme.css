@@ -1,0 +1,148 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #111111;
+  --foreground: #e4dfc8;
+  --card: #1c1c1c;
+  --card-foreground: #e4dfc8;
+  --popover: #1c1c1c;
+  --popover-foreground: #e4dfc8;
+  --primary: #c8a227;
+  --primary-foreground: #111111;
+  --secondary: #252520;
+  --secondary-foreground: #e4dfc8;
+  --muted: #252520;
+  --muted-foreground: #8a8573;
+  --accent: #c8a227;
+  --accent-foreground: #111111;
+  --destructive: #c0392b;
+  --destructive-foreground: #e4dfc8;
+  --border: rgba(200, 162, 39, 0.15);
+  --input: #252520;
+  --input-background: #252520;
+  --switch-background: #3a3a30;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: rgba(200, 162, 39, 0.4);
+  --yellow: #c8a227;
+  --yellow-soft: rgba(200, 162, 39, 0.12);
+  --yellow-bright: #d4b44a;
+  --chart-1: #c8a227;
+  --chart-2: #d4b44a;
+  --chart-3: #8a8573;
+  --chart-4: #e4dfc8;
+  --chart-5: #3a3a30;
+  --radius: 0.75rem;
+  --sidebar: #161616;
+  --sidebar-foreground: #e4dfc8;
+  --sidebar-primary: #c8a227;
+  --sidebar-primary-foreground: #111111;
+  --sidebar-accent: #252520;
+  --sidebar-accent-foreground: #e4dfc8;
+  --sidebar-border: rgba(200, 162, 39, 0.15);
+  --sidebar-ring: rgba(200, 162, 39, 0.4);
+}
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
